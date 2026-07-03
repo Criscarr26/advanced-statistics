@@ -30,7 +30,7 @@ por R², interpretación de coeficientes y visualización de la recta de regresi
 
 | Archivo | Descripción |
 |---|---|
-| `Nomina docente.xlsx` | Nómina docente universitaria 2023, anonimizada (sin nombres ni identificadores), provista como material del curso |
+| `Nomina docente.xlsx` | Extracto de la nómina docente 2023 provista en el curso, reducido a las tres columnas categóricas que usa el análisis (categoría, tipo de contrato y grado académico) — sin datos personales |
 | `Cancer_Data.csv` | Breast Cancer Wisconsin (dataset público de Kaggle) |
 | `datos_producción.csv` | Horas trabajadas/descanso y productos terminados |
 
