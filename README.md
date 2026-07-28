@@ -1,53 +1,53 @@
-# Estadística avanzada con Python
+# Advanced statistics with Python
 
-Práctica final de *Estadística Avanzada* (ITLA, carrera de Inteligencia Artificial):
-pruebas de hipótesis y modelos de regresión aplicados a datasets reales, con
-pandas, SciPy y scikit-learn. Los notebooks conservan sus resultados ejecutados.
+Final project for *Advanced Statistics* (ITLA, Artificial Intelligence degree):
+hypothesis tests and regression models applied to real datasets, with pandas,
+SciPy and scikit-learn. The notebooks keep their executed results.
 
-## Contenido
+## Contents
 
 ### [`practica_final.ipynb`](practica_final.ipynb)
 
-1. **Chi-cuadrado de independencia** — ¿el tipo de contrato depende de la categoría
-   del empleado? Sobre una nómina docente universitaria (datos anonimizados de 2023,
-   4,042 registros). Incluye matrices de frecuencias observadas y esperadas con
-   visualización comparativa.
-2. **Prueba t de Student** — ¿la variable `texture_worst` difiere entre diagnósticos
-   benignos y malignos? Sobre el dataset *Breast Cancer Wisconsin* (Kaggle), con
-   validación previa de supuestos: normalidad (Shapiro-Wilk) y homogeneidad de
-   varianzas (Levene), además de limpieza de datos.
-3. **Regresión logística** — clasificación de diagnósticos comparando modelos con
-   3, 5 y todas las variables predictoras, evaluados con accuracy, precision,
-   recall y F1, y análisis de la mejora entre escenarios.
+1. **Chi-square test of independence** — does contract type depend on the
+   employee's category? On a university teaching payroll (anonymized 2023 data,
+   4,042 records). Includes observed and expected frequency matrices with a
+   comparative visualization.
+2. **Student's t-test** — does the variable `texture_worst` differ between benign
+   and malignant diagnoses? On the *Breast Cancer Wisconsin* dataset (Kaggle), with
+   prior assumption checks: normality (Shapiro-Wilk) and homogeneity of variances
+   (Levene), plus data cleaning.
+3. **Logistic regression** — diagnosis classification comparing models with 3, 5
+   and all predictor variables, evaluated with accuracy, precision, recall and F1,
+   and an analysis of the improvement across scenarios.
 
 ### [`regresion_lineal.ipynb`](regresion_lineal.ipynb)
 
-Regresión lineal simple sobre datos de producción: ¿qué predice mejor la cantidad
-de productos terminados, las horas trabajadas o las horas de descanso? Comparación
-por R², interpretación de coeficientes y visualización de la recta de regresión.
+Simple linear regression on production data: what better predicts the number of
+finished products, hours worked or rest hours? Comparison by R², coefficient
+interpretation and visualization of the regression line.
 
-## Datos
+## Data
 
-| Archivo | Descripción |
+| File | Description |
 |---|---|
-| `Nomina docente.xlsx` | Extracto de la nómina docente 2023 provista en el curso, reducido a las tres columnas categóricas que usa el análisis (categoría, tipo de contrato y grado académico) — sin datos personales |
-| `Cancer_Data.csv` | Breast Cancer Wisconsin (dataset público de Kaggle) |
-| `datos_producción.csv` | Horas trabajadas/descanso y productos terminados |
+| `Nomina docente.xlsx` | Extract of the 2023 teaching payroll provided in the course, reduced to the three categorical columns used by the analysis (category, contract type and academic degree) — no personal data |
+| `Cancer_Data.csv` | Breast Cancer Wisconsin (public Kaggle dataset) |
+| `datos_producción.csv` | Hours worked/rest and finished products |
 
-Los notebooks leen los datos desde su misma carpeta, así que corren sin cambios.
+The notebooks read the data from their own folder, so they run without changes.
 
-## Uso
+## Usage
 
 ```bash
 pip install pandas scipy scikit-learn matplotlib seaborn openpyxl
 jupyter notebook practica_final.ipynb
 ```
 
-## Créditos
+## Credits
 
-Proyecto en equipo: Cristian Carrera, Robert De La Cruz, Fraylin Robles y
+Team project: Cristian Carrera, Robert De La Cruz, Fraylin Robles and
 Angel Abreu.
 
-## Licencia
+## License
 
 [MIT](LICENSE)
